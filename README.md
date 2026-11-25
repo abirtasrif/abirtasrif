@@ -6,13 +6,13 @@
   <!--START_SECTION:waka-->
 
 ```txt
-From: 16 November 2026 - To: 23 November 2026
+From: 17 November 2026 - To: 24 November 2026
 
-JavaScript   5 hrs 32 mins         █████████████████░░░░░░░░   67.49 %
-JSON         49 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.04 %
-Other        34 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.02 %
-Bash         20 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 %
-CSS          18 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 %
+JavaScript   4 hrs 23 mins         ████████████░░░░░░░░░░░░░   47.77 %
+JSON         1 hr 14 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.62 %
+CSS          1 hr                  ██▓░░░░░░░░░░░░░░░░░░░░░░   10.92 %
+TypeScript   49 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.90 %
+Bash         36 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.60 %
 ```
 
 <!--END_SECTION:waka-->
